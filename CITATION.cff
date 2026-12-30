@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "This citation identifies the gokayfem fork. Please also cite the original project at https://github.com/Fannovel16/comfyui_controlnet_aux."
+title: "sane-controlnet-aux (gokayfem fork of Fannovel16/comfyui_controlnet_aux)"
+type: software
+authors:
+  - name: "Fannovel16/comfyui_controlnet_aux contributors"
+  - given-names: "Gökay"
+    family-names: "Aydoğan"
+    alias: gokayfem
+    affiliation: "fal.ai"
+    email: "gokay@fal.ai"
+    orcid: "https://orcid.org/0000-0002-2343-9433"
+    website: "https://www.researchgate.net/profile/Goekay-Aydogan-2"
+repository-code: "https://github.com/gokayfem/sane-controlnet-aux"
+url: "https://github.com/gokayfem/sane-controlnet-aux"
+date-released: 2025-01-27
+license: Apache-2.0
